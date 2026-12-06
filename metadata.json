@@ -1,0 +1,6 @@
+{
+  "name": "SentinelVision Python Server",
+  "description": "Computer vision inference server console, live RTSP and frame detection inspector, ROI zone management, and downloadable FastAPI/OpenCV Python server bundle.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
